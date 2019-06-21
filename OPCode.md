@@ -27,6 +27,6 @@ Os opcodes utilizados estão definidos aqui (em binário):
 * 010101 - JGE
 * 010110 - JL
 * 010111 - JLE
-* 011000 - CMP
+* 011000 - CMP R1, R2
 * 011001 - MOV R1, R2
-* 011010 - ?
+* 011010 - CMP R1, constante
