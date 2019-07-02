@@ -7,11 +7,12 @@ São são ***2*** operações de ***acesso à memória*** e ***4*** de ***cálcu
 * 11 multiplicar
 
 #### Leitura de disco:
-* 0 ler
-* 1 escrever
+* 00 AV
+* 01 ler
+* 10 escrever
 
 Ex:
-ler e somar: 000
-Escrever e subtrair: 101
+ler e somar: 0100
+Escrever e subtrair: 1001
 
 _primeiro bit para ler/escrever e o resto para add/sub/mul/div_
